@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behamot — Be Happy &amp; Be Motivated | Free Compliment &amp; Motivation Generator</title>
+  <meta name="description" content="Behamot means Be Happy and Be Motivated. One click gives you an uplifting compliment or motivational quote. Free, instant, no signup needed.">
+  <meta name="keywords" content="behamot, compliment generator, motivation, be happy, daily quotes, positivity, free">
+  <meta property="og:title" content="Behamot — Be Happy & Be Motivated">
+  <meta property="og:description" content="One click, one uplifting message. Be happy and be motivated. Free and no signup.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Floating decorative emojis -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="float f1">✨</span>
+    <span class="float f2">💛</span>
+    <span class="float f3">🌟</span>
+    <span class="float f4">☀️</span>
+    <span class="float f5">🦋</span>
+    <span class="float f6">💫</span>
+    <span class="float f7">🌈</span>
+    <span class="float f8">🌸</span>
+  </div>
+
+  <main class="container">
+    <header>
+      <div class="logo-badge">✨</div>
+      <h1>Behamot</h1>
+      <p class="tagline"><span class="script">Be Happy</span> <span class="dot">•</span> <span class="script">Be Motivated</span></p>
+    </header>
+
+    <section class="card" id="messageCard" aria-live="polite">
+      <div class="quote-mark">“</div>
+      <p id="message">Tap the button below and let Behamot brighten your day!</p>
+      <div class="quote-mark bottom">”</div>
+    </section>
+
+    <div class="controls">
+      <button id="generateBtn" class="btn primary">Make me happy ✨</button>
+      <button id="copyBtn" class="btn glass">📋 Copy</button>
+      <button id="tweetBtn" class="btn glass">🐦 Share</button>
+    </div>
+
+    <p class="counter" id="counter"></p>
+
+    <button id="coffeeBtn" class="coffee-btn" aria-label="Support Behamot with crypto">
+      <span class="coffee-icon">☕</span>
+      <span>Buy me a coffee</span>
+      <span class="coffee-steam">♨</span>
+    </button>
+
+    <footer>
+      <p><strong>Behamot</strong> — Be Happy &amp; Be Motivated 💛<br>Free forever, no signup needed.</p>
+    </footer>
+  </main>
+
+  <div class="modal-overlay" id="donateModal" role="dialog" aria-modal="true" aria-labelledby="donateTitle">
+    <div class="modal">
+      <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+      <div class="modal-emoji">☕💛</div>
+      <h2 id="donateTitle">Support Behamot</h2>
+      <p class="modal-sub">Behamot is free forever. If it made you smile, a small crypto donation keeps the sparks flying. Thank you! 💛</p>
+
+      <div class="donation-option">
+        <div class="coin-header">
+          <span class="coin-badge btc">₿ Bitcoin (BTC)</span>
+        </div>
+        <div class="address-box">
+          <code>156tyC95rg14jJsQEeiHZtqbpuw1qqWxdF</code>
+          <button class="copy-address" data-address="156tyC95rg14jJsQEeiHZtqbpuw1qqWxdF">Copy</button>
+        </div>
+      </div>
+
+      <div class="donation-option">
+        <div class="coin-header">
+          <span class="coin-badge usdt">💵 USDT (TRC-20 / Tron)</span>
+        </div>
+        <div class="address-box">
+          <code>TVjTjwSkFu8FDMRwGbm2mgcfbJQfVprXR1</code>
+          <button class="copy-address" data-address="TVjTjwSkFu8FDMRwGbm2mgcfbJQfVprXR1">Copy</button>
+        </div>
+      </div>
+
+      <p class="modal-note">⚠️ Please double-check the address after copying. Send only BTC to the Bitcoin address and only USDT (Tron network) to the USDT address.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
